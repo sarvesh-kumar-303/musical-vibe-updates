@@ -1,11 +1,16 @@
 {
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
-  "versionName": "18.3.5",
-  "versionCode": 124,
+  "versionName": "19.5.0",
+  "versionCode": 201,
   "forceUpdate": false,
   "changelog": [
-    "Current stable release"
+    "360 Degree Audio",
+    "Surround Audio Effect",
+    "Dynamic App Icons",
+    "Updated Opening Screen",
+    "Musical Vibe Backup",
+    "Developer Email Support"
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/18.3.5/Musical-Vibe-18.3.5.apk"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/v19.5.0/Musical-Vibe-19.5.0.apk"
 }
