@@ -1,16 +1,20 @@
 {
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
-  "versionName": "19.9.12",
-  "versionCode": 207,
+  "versionName": "20.0.0",
+  "versionCode": 210,
   "forceUpdate": false,
   "changelog": [
-    "New welcome message for testers.",
-    "Admin can now reply to user reports.",
-    "Private replies in My history.",
-    "Multiple replies supported.",
-    "Offline access to saved replies."
+    "New Duo Couple (DC)",
+    "Multi-user synchronized music playback",
+    "Unique Guest ID and Backup Support",
+    "Enhanced 360° Audio",
+    "Improved Sound Quality",
+    "Admin Update Notifications",
+    "Reduced APK Size",
+    "Performance Improvements",
+    "Full APK Update System"
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V19.9.12/Musical-Vibe-19.9.12.apk",
-  "sha256": "27d269d5628cab0381c4135d6c0b19587184fff1129a12636341b4757b10beb0"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V20.0.0-stable/Musical-Vibe-20.0.0-stable.apk",
+  "sha256": "88a35da390885c094ca2ccb9b825d5f6927f8869321953ec8aa92ee2c45f1887"
 }
