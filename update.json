@@ -1,16 +1,18 @@
 {
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
-  "versionName": "19.9.9",
-  "versionCode": 204,
+  "versionName": "19.9.11",
+  "versionCode": 206,
   "forceUpdate": false,
   "changelog": [
-    "New Messages section",
-    "Send ideas directly to the developer",
-    "Request new features",
-    "Private Admin Inbox",
-    "Duplicate message prevention"
+    "New Welcome Popup",
+    "Personal Message History",
+    "Feature Request History",
+    "Admin Inbox Visibility Fixed",
+    "Improved Admin Login",
+    "Delete and Clear Message History",
+    "Improved Message Privacy"
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V19.9.9/Musical-Vibe-19.9.9.apk",
-  "sha256": "c94f74bd01d56af6d9ebe73260bf98ae745c2cd520841b2449ba3d616d67f075"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V19.9.11/Musical-Vibe-19.9.11.apk",
+  "sha256": "31f1d1cde4226e54b9842e66b0182083a0143e6ea0176d5285e6d02d0d5e825e"
 }
