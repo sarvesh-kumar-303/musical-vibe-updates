@@ -1,14 +1,16 @@
 {
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
-  "versionName": "19.6.1",
-  "versionCode": 203,
+  "versionName": "19.9.9",
+  "versionCode": 204,
   "forceUpdate": false,
   "changelog": [
-    "Winter theme for all five app icons",
-    "Beautiful snowfall animation",
-    "Animated opening and Home screen icons"
+    "New Messages section",
+    "Send ideas directly to the developer",
+    "Request new features",
+    "Private Admin Inbox",
+    "Duplicate message prevention"
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V19.6.1/Musical-Vibe-19.6.1.apk",
-  "sha256": "972d3733b26cda951a20e605023d6f70068d4ec57d4e677748641b7699602240"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V19.9.9/Musical-Vibe-19.9.9.apk",
+  "sha256": "c94f74bd01d56af6d9ebe73260bf98ae745c2cd520841b2449ba3d616d67f075"
 }
