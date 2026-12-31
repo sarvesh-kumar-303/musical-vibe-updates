@@ -2,15 +2,14 @@
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
   "versionName": "20.1.0",
-  "versionCode": 210,
+  "versionCode": 214,
   "forceUpdate": false,
   "changelog": [
-    "Duo Couple Improvements",
-    "Duo List and Invitations",
-    "Music Synchronization",
-    "Host Volume Synchronization",
-    "360 Audio Improvements",
-    "Performance Optimization"
+    "Accept a Duo Couple invitation to save both IDs in Duo List. Tap Invite to listen together again.",
+    "Turn on Invite alerts to open incoming requests directly from a notification. Invitations stay available for 30 minutes.",
+    "Group 360° moves sound around three or more phones. Use the numbered seating order in DC.",
+    "DC checks timing more often and gently corrects drift. The 360° effect uses smoother stereo delay and gain transitions."
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/20.1.0/Musical-Vibe-20.1.0.apk"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V20.1.0/Musical-Vibe-20.1.0.apk",
+  "sha256": "f5b7ce613aba9021bd0a2729b385a4a641a25f1d3cfcb598e4f192d357c682a2"
 }
