@@ -1,16 +1,17 @@
 {
   "appName": "Musical Vibe",
   "developer": "Sarvesh Kumar",
-  "versionName": "20.0.1",
-  "versionCode": 211,
+  "versionName": "20.0.3",
+  "versionCode": 213,
   "forceUpdate": false,
   "changelog": [
-    "Search DC ID and send Duo requests directly.",
-    "Automatic room creation.",
-    "Admin custom notification messages.",
-    "Notification history for users.",
-    "Reduced APK size."
+    "New Duo Couple headphones and heart icon",
+    "Improved Duo Couple audio synchronization",
+    "Fixed shuffle functionality",
+    "Fixed previous and next track issues",
+    "Improved music player performance",
+    "Enhanced Surround Audio"
   ],
-  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V20.0.1/Musical-Vibe-20.0.1.apk",
-  "sha256": "2d5b51aff472db58bafa9df0d2c620c4fb0b5942003c68834152ef1123af526c"
+  "downloadUrl": "https://github.com/sarvesh-kumar-303/musical-vibe-updates/releases/download/V20.0.3/Musical-Vibe-20.0.3.apk",
+  "sha256": "794b5f20a12eb7899102aef667e2c19e7b0766bc44345238a6f196d76c7ac937"
 }
